@@ -1,0 +1,5 @@
+booking_id,cloth_id,renter_id,owner_id,start_date,end_date,total_days,total_price,status,booking_date,washing_status,shipping_status
+B0001,C0001,U0002,U0001,2024-11-15,2024-11-17,3,10500,confirmed,2024-10-25,completed,pending
+B0002,C0003,U0005,U0003,2024-11-10,2024-11-12,3,4500,active,2024-10-20,completed,delivered_to_renter
+B0003,C0004,U0002,U0004,2024-11-20,2024-11-22,3,7500,pending,2024-10-28,pending,pending
+B0004,C0002,U0005,U0001,2024-10-15,2024-10-16,2,1600,completed,2024-10-10,completed,delivered_to_owner

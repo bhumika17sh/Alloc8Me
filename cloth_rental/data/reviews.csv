@@ -1,0 +1,3 @@
+review_id,booking_id,cloth_id,reviewer_id,reviewee_id,rating,comment,review_date
+R0001,B0004,C0002,U0005,U0001,5,Beautiful dress! Perfect fit and excellent condition. Owner was very cooperative.,2024-10-17
+R0002,B0004,C0002,U0001,U0005,5,Great renter! Returned the item on time in perfect condition.,2024-10-17

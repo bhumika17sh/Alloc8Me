@@ -1,0 +1,6 @@
+user_id,name,email,password,user_type,phone,location,rating,total_reviews,joined_date
+U0001,Priya Sharma,priya@example.com,ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f,owner,9876543210,Mumbai,4.8,15,2024-01-15
+U0002,Rahul Kumar,rahul@example.com,ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f,renter,9876543211,Delhi,4.5,8,2024-02-20
+U0003,Ananya Patel,ananya@example.com,ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f,both,9876543212,Bangalore,4.9,22,2024-01-10
+U0004,Vikram Singh,vikram@example.com,ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f,owner,9876543213,Jaipur,4.7,12,2024-03-05
+U0005,Sneha Reddy,sneha@example.com,ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f,renter,9876543214,Hyderabad,4.6,10,2024-02-15
